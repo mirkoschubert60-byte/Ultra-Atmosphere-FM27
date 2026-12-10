@@ -35,7 +35,11 @@ def query(params):
     params = {"format": "json", "formatversion": 2, **params}
     for attempt in range(6):
         try:
-            response = SESSION.get(API, params=params, timeout=35)
+            response = SESSION.get(API, params=sorted(params.items()), timeout=35)
+            # A read-only API query can also use form-encoded POST when
+            # Commons rejects URL parameter normalization.
+            if response.ok and response.json().get("error", {}).get("code") == "urlparamnormal":
+                response = SESSION.post(API, data=params, timeout=35)
             if response.status_code in (429, 500, 502, 503, 504):
                 if attempt == 5:
                     response.raise_for_status()
