@@ -1,10 +1,10 @@
 {
-  "next_index": 31950,
-  "processed": 31950,
+  "next_index": 32000,
+  "processed": 32000,
   "errors": 4,
-  "candidates": 10825,
+  "candidates": 10866,
   "catalog_id": "world-42757-v1",
   "total_clubs": 42757,
-  "updated_at": "2026-12-10T16:50:37.349368+00:00",
-  "retry_cursor": 484
+  "updated_at": "2026-12-10T18:16:11.814442+00:00",
+  "retry_cursor": 485
 }
