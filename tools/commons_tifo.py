@@ -36,10 +36,14 @@ def query(params):
     for attempt in range(6):
         try:
             response = SESSION.get(API, params=sorted(params.items()), timeout=35)
-            # A read-only API query can also use form-encoded POST when
-            # Commons rejects URL parameter normalization.
-            if response.ok and response.json().get("error", {}).get("code") == "urlparamnormal":
-                response = SESSION.post(API, data=params, timeout=35)
+            # A malformed image can make the thumbnail normalization fail for
+            # the whole generator query. Retry without the thumbnail dimensions,
+            # retaining image URLs and metadata rather than skipping the club.
+            if "iiurlwidth" in params and response.ok and response.json().get("error", {}).get("code") == "urlparamnormal":
+                original_params = {k: v for k, v in params.items()
+                                   if k not in ("iiurlwidth", "iiurlheight", "iiurlparam")}
+                print("Commons thumbnail normalization failed; requesting original image metadata", flush=True)
+                response = SESSION.get(API, params=sorted(original_params.items()), timeout=35)
             if response.status_code in (429, 500, 502, 503, 504):
                 if attempt == 5:
                     response.raise_for_status()
