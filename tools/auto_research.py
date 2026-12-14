@@ -5,6 +5,7 @@ import csv
 import json
 import os
 import pathlib
+import signal
 import sys
 import time
 from datetime import datetime, timezone
@@ -21,11 +22,29 @@ ERRORS = ROOT / "world_errors.jsonl"
 RESOLVED = ROOT / "world_resolved_errors.jsonl"
 CATALOG = ROOT / "seed_40.json"
 
+# Keep enough of the 60-minute GitHub job for committing and pushing.
+# A slow Commons search must never consume the whole job.
+RUN_BUDGET_SECONDS = 25 * 60
+CLUB_BUDGET_SECONDS = 8 * 60
+
+def bounded_search(club_name):
+    """Finish a complete club search or raise so it remains eligible for retry."""
+    def expired(signum, frame):
+        raise TimeoutError("Commons club search exceeded its time budget")
+    previous_handler = signal.signal(signal.SIGALRM, expired)
+    signal.setitimer(signal.ITIMER_REAL, CLUB_BUDGET_SECONDS)
+    try:
+        return list(search(club_name, limit=3))
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, previous_handler)
+
 def append_jsonl(path, data):
     with path.open("a", encoding="utf-8") as f:
         f.write(json.dumps(data, ensure_ascii=False, sort_keys=True) + "\n")
 
 def main():
+    deadline = time.monotonic() + RUN_BUDGET_SECONDS
     parser = argparse.ArgumentParser()
     parser.add_argument("--count", type=int, default=30)
     parser.add_argument("--catalog", default=str(CATALOG))
@@ -81,7 +100,7 @@ def main():
         now_retry = datetime.now(timezone.utc).isoformat()
         try:
             found = 0
-            for item in search(club["name"], limit=3):
+            for item in bounded_search(club["name"]):
                 item["club_id"] = club["uid"]
                 item["women"] = club.get("women", False)
                 decision = assess(item)
@@ -105,23 +124,32 @@ def main():
         else:
             print("PENDING: all catalog entries scanned, but retries remain")
         return
+    consecutive_failures = 0
     for index in range(start, min(start + args.count, len(clubs))):
+        if time.monotonic() >= deadline:
+            print("TIME BUDGET: saving completed work before job timeout", flush=True)
+            break
+        if consecutive_failures >= 2:
+            print("BACKOFF: saving progress and deferring further searches", flush=True)
+            break
         club = clubs[index]
         found = 0
         try:
             # Search output is only a candidate. Same names can denote men's/women's clubs.
-            for item in search(club["name"], limit=3):
+            for item in bounded_search(club["name"]):
                 item["club_id"] = club["uid"]
                 item["women"] = club.get("women", False)
                 decision = assess(item)
                 append_jsonl(RESULTS, {**item, "triage_status": decision["status"], "triage_reason": decision["reason"],
                                        "auto_approved": False, "searched_at": now})
                 found += 1
+            consecutive_failures = 0
             print("OK", index, club["name"], found, flush=True)
         except Exception as exc:
             append_jsonl(ERRORS, {"index": index, "uid": club["uid"], "name": club["name"],
                                   "error": str(exc), "searched_at": now, "retry_needed": True})
             state["errors"] += 1
+            consecutive_failures += 1
             print("FAILED", index, club["name"], str(exc), flush=True)
         state["next_index"] = index + 1
         state["processed"] += 1
