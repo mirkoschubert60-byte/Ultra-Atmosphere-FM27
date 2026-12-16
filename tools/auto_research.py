@@ -24,7 +24,7 @@ CATALOG = ROOT / "seed_40.json"
 
 # Keep enough of the 60-minute GitHub job for committing and pushing.
 # A slow Commons search must never consume the whole job.
-RUN_BUDGET_SECONDS = 25 * 60
+RUN_BUDGET_SECONDS = 35 * 60
 CLUB_BUDGET_SECONDS = 8 * 60
 
 def bounded_search(club_name):
@@ -49,8 +49,8 @@ def main():
     parser.add_argument("--count", type=int, default=30)
     parser.add_argument("--catalog", default=str(CATALOG))
     args = parser.parse_args()
-    if not 1 <= args.count <= 50:
-        parser.error("count must be 1..50")
+    if not 1 <= args.count <= 150:
+        parser.error("count must be 1..150")
     catalog_path = pathlib.Path(args.catalog)
     if catalog_path.is_dir():
         parts = sorted(catalog_path.glob("part_*.json"))
