@@ -59,3 +59,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35063, "name": "VV Anjum", "retry_needed": true, "searched_at": "2026-12-15T08:19:24.552805+00:00", "uid": 37078451}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35102, "name": "Willowburn FC (Brisbane)", "retry_needed": true, "searched_at": "2026-12-16T03:47:42.027997+00:00", "uid": 2000003471}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35103, "name": "Wykels Hallum", "retry_needed": true, "searched_at": "2026-12-16T03:47:42.027997+00:00", "uid": 37076559}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35104, "name": "Yarra Jets FC", "retry_needed": true, "searched_at": "2026-12-16T14:55:55.681417+00:00", "uid": 2000132899}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35105, "name": "YaSKO Sharhorod", "retry_needed": true, "searched_at": "2026-12-16T14:55:55.681417+00:00", "uid": 71016798}
