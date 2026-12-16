@@ -6,7 +6,7 @@ on:
       - 'Data/research_batches/catalog_parts/**'
       - 'tools/auto_research.py'
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '7,17,27,37,47,57 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,12 +21,13 @@ jobs:
       - uses: actions/checkout@v5
         with:
           persist-credentials: true
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
       - name: Research worldwide club catalog
-        run: python tools/auto_research.py --catalog Data/research_batches/catalog_parts --count 50
+        run: python tools/auto_research.py --catalog Data/research_batches/catalog_parts --count 150
       - name: Commit progress and source metadata
         run: |
           git config user.name "github-actions[bot]"
@@ -37,21 +38,15 @@ jobs:
             exit 0
           fi
           git commit -m "Research next FM27 clubs automatically [skip ci]"
-          # On a conflict, discard ONLY this runner's unpushed batch and
-          # regenerate it from the latest committed state. Never force-push.
+          # If another run changed research data, stop instead of overwriting it.
+          # The next scheduled run checks out current main. Never force-push.
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             if ! git rebase origin/main; then
               git rebase --abort || true
-              echo "Rebase conflict; rebuilding research batch from latest origin/main (attempt $attempt)."
-              git reset --hard origin/main
-              python tools/auto_research.py --catalog Data/research_batches/catalog_parts --count 50
-              git add -A Data/research_batches/
-              if git diff --cached --quiet; then
-                echo "Research already incorporated upstream."
-                exit 0
-              fi
-              git commit -m "Research next FM27 clubs automatically [skip ci]"
+              echo "Rebase conflict; preserving existing remote research data (attempt $attempt)."
+              echo "::error::Concurrent research changes detected. Next scheduled run resumes from the latest saved progress."
+              exit 1
             fi
             if git push origin HEAD:main; then
               echo "Research progress saved successfully."
