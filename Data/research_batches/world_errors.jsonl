@@ -68,3 +68,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35179, "name": "AVV Alphen", "retry_needed": true, "searched_at": "2026-12-17T02:54:09.111752+00:00", "uid": 2000005706}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35181, "name": "Balltorps FF", "retry_needed": true, "searched_at": "2026-12-17T09:01:31.282036+00:00", "uid": 93057923}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35182, "name": "Bank of Guam Strykers FC", "retry_needed": true, "searched_at": "2026-12-17T09:01:31.282036+00:00", "uid": 2000340900}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35190, "name": "Bewdley Town", "retry_needed": true, "searched_at": "2026-12-17T15:44:47.218377+00:00", "uid": 29010609}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35197, "name": "BMC Berlicum", "retry_needed": true, "searched_at": "2026-12-17T15:44:47.218377+00:00", "uid": 2000009870}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35214, "name": "Buckingham", "retry_needed": true, "searched_at": "2026-12-17T15:44:47.218377+00:00", "uid": 2000271105}
