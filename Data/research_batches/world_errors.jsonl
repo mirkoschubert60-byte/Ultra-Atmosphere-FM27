@@ -71,3 +71,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35190, "name": "Bewdley Town", "retry_needed": true, "searched_at": "2026-12-17T15:44:47.218377+00:00", "uid": 29010609}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35197, "name": "BMC Berlicum", "retry_needed": true, "searched_at": "2026-12-17T15:44:47.218377+00:00", "uid": 2000009870}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35214, "name": "Buckingham", "retry_needed": true, "searched_at": "2026-12-17T15:44:47.218377+00:00", "uid": 2000271105}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35233, "name": "CD Lumbreras", "retry_needed": true, "searched_at": "2026-12-17T20:00:02.227457+00:00", "uid": 814749}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35238, "name": "CF Pomar", "retry_needed": true, "searched_at": "2026-12-17T20:00:02.227457+00:00", "uid": 67105864}
