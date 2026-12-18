@@ -81,3 +81,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35404, "name": "Götene IF", "retry_needed": true, "searched_at": "2026-12-18T08:49:31.677379+00:00", "uid": 2544}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35452, "name": "HSV Fotball", "retry_needed": true, "searched_at": "2026-12-18T22:46:12.171244+00:00", "uid": 53069828}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35453, "name": "Husie IF", "retry_needed": true, "searched_at": "2026-12-18T22:46:12.171244+00:00", "uid": 2556}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35457, "name": "I.C.S. Tridentum", "retry_needed": true, "searched_at": "2026-12-18T23:16:25.911186+00:00", "uid": 2000586745}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35466, "name": "IFK Arvidsjaur", "retry_needed": true, "searched_at": "2026-12-18T23:16:25.911186+00:00", "uid": 2564}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35477, "name": "IFK Timrå", "retry_needed": true, "searched_at": "2026-12-18T23:16:25.911186+00:00", "uid": 2662}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35479, "name": "IFK Uddevalla", "retry_needed": true, "searched_at": "2026-12-18T23:16:25.911186+00:00", "uid": 2585}
