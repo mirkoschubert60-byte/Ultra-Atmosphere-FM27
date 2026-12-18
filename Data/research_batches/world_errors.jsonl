@@ -79,3 +79,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35400, "name": "Glories Fukushima", "retry_needed": true, "searched_at": "2026-12-18T08:49:31.677379+00:00", "uid": 792346}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35403, "name": "Gold Coast Knights (Gold Coast)", "retry_needed": true, "searched_at": "2026-12-18T08:49:31.677379+00:00", "uid": 2000153867}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35404, "name": "Götene IF", "retry_needed": true, "searched_at": "2026-12-18T08:49:31.677379+00:00", "uid": 2544}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35452, "name": "HSV Fotball", "retry_needed": true, "searched_at": "2026-12-18T22:46:12.171244+00:00", "uid": 53069828}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35453, "name": "Husie IF", "retry_needed": true, "searched_at": "2026-12-18T22:46:12.171244+00:00", "uid": 2556}
