@@ -41,19 +41,27 @@ jobs:
           # If another run changed research data, stop instead of overwriting it.
           # The next scheduled run checks out current main. Never force-push.
           for attempt in 1 2 3 4 5; do
-            git fetch origin main
+            if ! timeout 60s git fetch origin main; then
+              echo "::warning::Git fetch failed (attempt $attempt/5); keeping local research commit."
+              if [ "$attempt" -lt 5 ]; then sleep $((5 * 2 ** (attempt - 1))); fi
+              continue
+            fi
+            if git merge-base --is-ancestor HEAD origin/main; then
+              echo "Research progress already present on remote."
+              exit 0
+            fi
             if ! git rebase origin/main; then
               git rebase --abort || true
               echo "Rebase conflict; preserving existing remote research data (attempt $attempt)."
               echo "::error::Concurrent research changes detected. Next scheduled run resumes from the latest saved progress."
               exit 1
             fi
-            if git push origin HEAD:main; then
+            if timeout 60s git push origin HEAD:main; then
               echo "Research progress saved successfully."
               exit 0
             fi
-            echo "Concurrent push detected; retry $attempt"
-            sleep $((attempt * 5))
+            echo "::warning::Git push failed (attempt $attempt/5); keeping local research commit."
+            if [ "$attempt" -lt 5 ]; then sleep $((5 * 2 ** (attempt - 1))); fi
           done
-          echo "::error::Push failed after five retries; remote data left untouched."
+          echo "::error::Could not confirm remote progress after five attempts; no force-push performed."
           exit 1
