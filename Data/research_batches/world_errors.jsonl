@@ -88,3 +88,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35489, "name": "IK Huge", "retry_needed": true, "searched_at": "2026-12-19T02:16:21.446017+00:00", "uid": 616322}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35491, "name": "IK Sturehov", "retry_needed": true, "searched_at": "2026-12-19T02:16:21.446017+00:00", "uid": 4300750}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35495, "name": "Islanders FC", "retry_needed": true, "searched_at": "2026-12-19T02:16:21.446017+00:00", "uid": 2000340890}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35563, "name": "Märsta IK", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 68024209}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35569, "name": "Mölltorp/Breviks AIF", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 93090515}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35571, "name": "Mönsterås GIF", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 2623}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35573, "name": "Munktorps BK", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 93056637}
