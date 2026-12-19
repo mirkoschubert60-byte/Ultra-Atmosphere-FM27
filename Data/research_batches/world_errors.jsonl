@@ -92,3 +92,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35569, "name": "Mölltorp/Breviks AIF", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 93090515}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35571, "name": "Mönsterås GIF", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 2623}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35573, "name": "Munktorps BK", "retry_needed": true, "searched_at": "2026-12-19T14:00:18.574455+00:00", "uid": 93056637}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35587, "name": "NK Croatia Malmö", "retry_needed": true, "searched_at": "2026-12-19T18:14:40.894116+00:00", "uid": 614172}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35589, "name": "NK Goricanka Rogasovci", "retry_needed": true, "searched_at": "2026-12-19T18:14:40.894116+00:00", "uid": 7583428}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35590, "name": "Nooit Gedacht", "retry_needed": true, "searched_at": "2026-12-19T18:14:40.894116+00:00", "uid": 37070834}
