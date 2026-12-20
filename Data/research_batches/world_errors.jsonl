@@ -98,3 +98,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35714, "name": "SC Bant", "retry_needed": true, "searched_at": "2026-12-20T03:15:49.718260+00:00", "uid": 37078984}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35739, "name": "SF Deinum", "retry_needed": true, "searched_at": "2026-12-20T03:15:49.718260+00:00", "uid": 2000205055}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35753, "name": "Skultorps IF", "retry_needed": true, "searched_at": "2026-12-20T09:28:25.412094+00:00", "uid": 613828}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35788, "name": "Stabia Sporting Club", "retry_needed": true, "searched_at": "2026-12-20T15:25:42.834843+00:00", "uid": 2000581366}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35789, "name": "Staffolo", "retry_needed": true, "searched_at": "2026-12-20T15:25:42.834843+00:00", "uid": 43386030}
