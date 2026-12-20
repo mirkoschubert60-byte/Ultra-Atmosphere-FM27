@@ -100,3 +100,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35753, "name": "Skultorps IF", "retry_needed": true, "searched_at": "2026-12-20T09:28:25.412094+00:00", "uid": 613828}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35788, "name": "Stabia Sporting Club", "retry_needed": true, "searched_at": "2026-12-20T15:25:42.834843+00:00", "uid": 2000581366}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35789, "name": "Staffolo", "retry_needed": true, "searched_at": "2026-12-20T15:25:42.834843+00:00", "uid": 43386030}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35791, "name": "Stella Maris", "retry_needed": true, "searched_at": "2026-12-20T19:26:36.655889+00:00", "uid": 43607873}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35795, "name": "Stugsunds IF", "retry_needed": true, "searched_at": "2026-12-20T19:26:36.655889+00:00", "uid": 611009}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35797, "name": "Sundbybergs IK", "retry_needed": true, "searched_at": "2026-12-20T19:26:36.655889+00:00", "uid": 616330}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35803, "name": "SV Argo", "retry_needed": true, "searched_at": "2026-12-20T19:26:36.655889+00:00", "uid": 2000009778}
