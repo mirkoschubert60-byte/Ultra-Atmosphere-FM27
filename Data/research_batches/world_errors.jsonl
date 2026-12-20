@@ -97,3 +97,4 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35590, "name": "Nooit Gedacht", "retry_needed": true, "searched_at": "2026-12-19T18:14:40.894116+00:00", "uid": 37070834}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35714, "name": "SC Bant", "retry_needed": true, "searched_at": "2026-12-20T03:15:49.718260+00:00", "uid": 37078984}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35739, "name": "SF Deinum", "retry_needed": true, "searched_at": "2026-12-20T03:15:49.718260+00:00", "uid": 2000205055}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35753, "name": "Skultorps IF", "retry_needed": true, "searched_at": "2026-12-20T09:28:25.412094+00:00", "uid": 613828}
