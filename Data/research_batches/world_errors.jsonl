@@ -110,3 +110,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35964, "name": "VV De Fendert", "retry_needed": true, "searched_at": "2026-12-21T07:48:46.292751+00:00", "uid": 2000011401}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35979, "name": "VV Egmond", "retry_needed": true, "searched_at": "2026-12-21T17:18:41.081811+00:00", "uid": 2000005427}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35992, "name": "VV Hapse Boys", "retry_needed": true, "searched_at": "2026-12-21T17:18:41.081811+00:00", "uid": 2000005326}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36003, "name": "VV Irene '58", "retry_needed": true, "searched_at": "2026-12-21T23:42:17.445179+00:00", "uid": 2000008981}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36004, "name": "VV Kapelle", "retry_needed": true, "searched_at": "2026-12-21T23:42:17.445179+00:00", "uid": 2000009646}
