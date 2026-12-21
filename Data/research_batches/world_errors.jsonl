@@ -108,3 +108,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35920, "name": "Västerås BK 30", "retry_needed": true, "searched_at": "2026-12-21T01:34:04.181637+00:00", "uid": 68001971}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35932, "name": "Vigor Nuova Gualdo Bastardo", "retry_needed": true, "searched_at": "2026-12-21T07:48:46.292751+00:00", "uid": 43124347}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 35964, "name": "VV De Fendert", "retry_needed": true, "searched_at": "2026-12-21T07:48:46.292751+00:00", "uid": 2000011401}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35979, "name": "VV Egmond", "retry_needed": true, "searched_at": "2026-12-21T17:18:41.081811+00:00", "uid": 2000005427}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 35992, "name": "VV Hapse Boys", "retry_needed": true, "searched_at": "2026-12-21T17:18:41.081811+00:00", "uid": 2000005326}
