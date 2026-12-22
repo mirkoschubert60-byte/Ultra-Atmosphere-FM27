@@ -118,3 +118,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36031, "name": "VV Oranje Zwart", "retry_needed": true, "searched_at": "2026-12-22T11:43:23.711737+00:00", "uid": 2000005209}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36036, "name": "VV Read Swart", "retry_needed": true, "searched_at": "2026-12-22T11:43:23.711737+00:00", "uid": 2000005235}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36038, "name": "VV Reutum", "retry_needed": true, "searched_at": "2026-12-22T11:43:23.711737+00:00", "uid": 2000005014}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36047, "name": "VV Schipluiden", "retry_needed": true, "searched_at": "2026-12-22T18:18:08.020644+00:00", "uid": 2000011186}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36048, "name": "VV Schoonhoven", "retry_needed": true, "searched_at": "2026-12-22T18:18:08.020644+00:00", "uid": 2000011410}
