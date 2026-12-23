@@ -134,3 +134,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36089, "name": "VV Zwanenburg", "retry_needed": true, "searched_at": "2026-12-23T10:38:48.323678+00:00", "uid": 2000005669}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36098, "name": "Wartburgia", "retry_needed": true, "searched_at": "2026-12-23T10:38:48.323678+00:00", "uid": 37078845}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36105, "name": "WSV '30", "retry_needed": true, "searched_at": "2026-12-23T10:38:48.323678+00:00", "uid": 2000025275}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36106, "name": "WVV '34", "retry_needed": true, "searched_at": "2026-12-23T17:35:36.805891+00:00", "uid": 2000005017}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36109, "name": "Ytterby IS", "retry_needed": true, "searched_at": "2026-12-23T17:35:36.805891+00:00", "uid": 2688}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36114, "name": "Zwaluwen Utrecht 1911", "retry_needed": true, "searched_at": "2026-12-23T17:35:36.805891+00:00", "uid": 2000005481}
