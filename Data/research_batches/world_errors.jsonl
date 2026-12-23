@@ -125,3 +125,9 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36064, "name": "VV TLC", "retry_needed": true, "searched_at": "2026-12-22T23:22:48.182400+00:00", "uid": 2000005049}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36066, "name": "VV Trinitas (B)", "retry_needed": true, "searched_at": "2026-12-22T23:22:48.182400+00:00", "uid": 2000005208}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36067, "name": "VV Trinitas Oisterwijk", "retry_needed": true, "searched_at": "2026-12-22T23:22:48.182400+00:00", "uid": 2000009174}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36068, "name": "VV UDI", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000022696}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36077, "name": "VV Vuren", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000011432}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36079, "name": "VV Walram", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000009509}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36083, "name": "VV WIK", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000005700}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36085, "name": "VV Winkel", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000005347}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36086, "name": "VV Witkampers", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000005315}
