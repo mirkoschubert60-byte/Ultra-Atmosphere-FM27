@@ -137,3 +137,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36106, "name": "WVV '34", "retry_needed": true, "searched_at": "2026-12-23T17:35:36.805891+00:00", "uid": 2000005017}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36109, "name": "Ytterby IS", "retry_needed": true, "searched_at": "2026-12-23T17:35:36.805891+00:00", "uid": 2688}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36114, "name": "Zwaluwen Utrecht 1911", "retry_needed": true, "searched_at": "2026-12-23T17:35:36.805891+00:00", "uid": 2000005481}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36139, "name": "Argignano Calcio", "retry_needed": true, "searched_at": "2026-12-23T22:08:31.425819+00:00", "uid": 2000386693}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36141, "name": "Associação Anjos do Céu", "retry_needed": true, "searched_at": "2026-12-23T22:08:31.425819+00:00", "uid": 2000210044}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36154, "name": "Bhutan Under 19s", "retry_needed": true, "searched_at": "2026-12-23T22:08:31.425819+00:00", "uid": 2000379328}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36158, "name": "BK Vejle Kammeraterne", "retry_needed": true, "searched_at": "2026-12-23T22:08:31.425819+00:00", "uid": 933904}
