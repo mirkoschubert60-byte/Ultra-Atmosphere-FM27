@@ -131,3 +131,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36083, "name": "VV WIK", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000005700}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36085, "name": "VV Winkel", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000005347}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36086, "name": "VV Witkampers", "retry_needed": true, "searched_at": "2026-12-23T03:26:36.987337+00:00", "uid": 2000005315}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36089, "name": "VV Zwanenburg", "retry_needed": true, "searched_at": "2026-12-23T10:38:48.323678+00:00", "uid": 2000005669}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36098, "name": "Wartburgia", "retry_needed": true, "searched_at": "2026-12-23T10:38:48.323678+00:00", "uid": 37078845}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36105, "name": "WSV '30", "retry_needed": true, "searched_at": "2026-12-23T10:38:48.323678+00:00", "uid": 2000025275}
