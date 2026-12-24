@@ -146,3 +146,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36174, "name": "Caerleon FC", "retry_needed": true, "searched_at": "2026-12-24T02:37:29.021364+00:00", "uid": 350950}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36180, "name": "Calne Town", "retry_needed": true, "searched_at": "2026-12-24T02:37:29.021364+00:00", "uid": 7940203}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36181, "name": "Camelford", "retry_needed": true, "searched_at": "2026-12-24T02:37:29.021364+00:00", "uid": 90069949}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36183, "name": "Cantiano Calcio", "retry_needed": true, "searched_at": "2026-12-24T09:18:29.483828+00:00", "uid": 43386014}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36186, "name": "Cardiff Bay Harlequins", "retry_needed": true, "searched_at": "2026-12-24T09:18:29.483828+00:00", "uid": 351035}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36187, "name": "Cardigan Town", "retry_needed": true, "searched_at": "2026-12-24T09:18:29.483828+00:00", "uid": 354937}
