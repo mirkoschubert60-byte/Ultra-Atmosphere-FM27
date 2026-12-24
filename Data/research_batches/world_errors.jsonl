@@ -149,3 +149,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36183, "name": "Cantiano Calcio", "retry_needed": true, "searched_at": "2026-12-24T09:18:29.483828+00:00", "uid": 43386014}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36186, "name": "Cardiff Bay Harlequins", "retry_needed": true, "searched_at": "2026-12-24T09:18:29.483828+00:00", "uid": 351035}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36187, "name": "Cardigan Town", "retry_needed": true, "searched_at": "2026-12-24T09:18:29.483828+00:00", "uid": 354937}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36188, "name": "Cascia", "retry_needed": true, "searched_at": "2026-12-24T16:39:13.313017+00:00", "uid": 43386410}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36189, "name": "Casette D'Ete 1968 Calcio", "retry_needed": true, "searched_at": "2026-12-24T16:39:13.313017+00:00", "uid": 2000374002}
