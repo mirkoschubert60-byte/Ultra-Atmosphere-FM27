@@ -163,3 +163,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36216, "name": "Coventry Marconi", "retry_needed": true, "searched_at": "2026-12-25T15:42:57.110708+00:00", "uid": 5108728}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36217, "name": "CP Salas", "retry_needed": true, "searched_at": "2026-12-25T20:53:51.662612+00:00", "uid": 67106007}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36218, "name": "CPD Aberffraw", "retry_needed": true, "searched_at": "2026-12-25T20:53:51.662612+00:00", "uid": 74014398}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36225, "name": "Dianalund Idrætsforening", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 2000550315}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36234, "name": "Faleasiu FC", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 88028953}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36250, "name": "Football Club Haderslev 6100", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 2000379013}
