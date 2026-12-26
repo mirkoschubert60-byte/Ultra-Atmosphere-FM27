@@ -166,3 +166,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36225, "name": "Dianalund Idrætsforening", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 2000550315}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36234, "name": "Faleasiu FC", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 88028953}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36250, "name": "Football Club Haderslev 6100", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 2000379013}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36257, "name": "Fußballclub Schwarzenberg 1b", "retry_needed": true, "searched_at": "2026-12-26T06:43:39.146618+00:00", "uid": 16325012}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36258, "name": "Futebol Clube Pantanal", "retry_needed": true, "searched_at": "2026-12-26T06:43:39.146618+00:00", "uid": 2000521606}
