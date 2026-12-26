@@ -168,3 +168,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36250, "name": "Football Club Haderslev 6100", "retry_needed": true, "searched_at": "2026-12-26T00:43:50.933838+00:00", "uid": 2000379013}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36257, "name": "Fußballclub Schwarzenberg 1b", "retry_needed": true, "searched_at": "2026-12-26T06:43:39.146618+00:00", "uid": 16325012}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36258, "name": "Futebol Clube Pantanal", "retry_needed": true, "searched_at": "2026-12-26T06:43:39.146618+00:00", "uid": 2000521606}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36259, "name": "G.S. Ponte a Cappiano", "retry_needed": true, "searched_at": "2026-12-26T13:45:22.788908+00:00", "uid": 43079051}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36260, "name": "Galaxy Football Club", "retry_needed": true, "searched_at": "2026-12-26T13:45:22.788908+00:00", "uid": 43048792}
