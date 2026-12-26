@@ -173,3 +173,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36272, "name": "Hapoel Dir-Khana (EXT)", "retry_needed": true, "searched_at": "2026-12-26T18:27:05.877279+00:00", "uid": 42019691}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36289, "name": "Ilminster Town", "retry_needed": true, "searched_at": "2026-12-26T18:27:05.877279+00:00", "uid": 2000461214}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36290, "name": "Ilves Jämsänkoski", "retry_needed": true, "searched_at": "2026-12-26T18:27:05.877279+00:00", "uid": 518351}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36291, "name": "Immingham Town", "retry_needed": true, "searched_at": "2026-12-26T22:15:03.452086+00:00", "uid": 2000026819}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36294, "name": "Ittiri Calcio", "retry_needed": true, "searched_at": "2026-12-26T22:15:03.452086+00:00", "uid": 2000577426}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36296, "name": "Jokelan Kisa", "retry_needed": true, "searched_at": "2026-12-26T22:15:03.452086+00:00", "uid": 33064930}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36297, "name": "Juventa '12", "retry_needed": true, "searched_at": "2026-12-26T22:15:03.452086+00:00", "uid": 2000059605}
