@@ -188,3 +188,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36350, "name": "Nibe BK", "retry_needed": true, "searched_at": "2026-12-27T07:43:40.520338+00:00", "uid": 27032354}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36354, "name": "Nuova A.C. San Paolo", "retry_needed": true, "searched_at": "2026-12-27T14:49:18.810854+00:00", "uid": 43607782}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36355, "name": "Oakwood", "retry_needed": true, "searched_at": "2026-12-27T14:49:18.810854+00:00", "uid": 8325038}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36357, "name": "Oratorio Urago Mella", "retry_needed": true, "searched_at": "2026-12-27T19:14:35.137200+00:00", "uid": 43066094}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36362, "name": "Palazzo Pignano", "retry_needed": true, "searched_at": "2026-12-27T19:14:35.137200+00:00", "uid": 43607785}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36368, "name": "Perticara", "retry_needed": true, "searched_at": "2026-12-27T19:14:35.137200+00:00", "uid": 43607765}
