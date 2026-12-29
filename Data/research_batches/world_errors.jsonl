@@ -210,3 +210,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36476, "name": "U.S. Calcio Montenero", "retry_needed": true, "searched_at": "2026-12-29T03:17:28.759038+00:00", "uid": 1413270}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36479, "name": "U.S.G Grottazzolina MSPM", "retry_needed": true, "searched_at": "2026-12-29T03:17:28.759038+00:00", "uid": 2000128054}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36480, "name": "Ugyen Academy", "retry_needed": true, "searched_at": "2026-12-29T03:17:28.759038+00:00", "uid": 2000379321}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36483, "name": "US San Vicente", "retry_needed": true, "searched_at": "2026-12-29T11:22:45.737273+00:00", "uid": 67100025}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36486, "name": "Valera Fratta", "retry_needed": true, "searched_at": "2026-12-29T11:22:45.737273+00:00", "uid": 43321007}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36496, "name": "Viscontini", "retry_needed": true, "searched_at": "2026-12-29T11:22:45.737273+00:00", "uid": 43607794}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36497, "name": "VV Alem", "retry_needed": true, "searched_at": "2026-12-29T11:22:45.737273+00:00", "uid": 2000045912}
