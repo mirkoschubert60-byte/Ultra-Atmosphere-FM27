@@ -220,3 +220,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36516, "name": "World Sportservice", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 2000583689}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36524, "name": "Winslow United", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 8601395}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36525, "name": "A.C. Borghetto 1937", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 43386560}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36529, "name": "A.S. Atletico Benevento Calcio", "retry_needed": true, "searched_at": "2026-12-30T06:54:31.857135+00:00", "uid": 43066308}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36532, "name": "A.S.D. Falconarese", "retry_needed": true, "searched_at": "2026-12-30T06:54:31.857135+00:00", "uid": 7984172}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36535, "name": "Abertillery Bluebirds", "retry_needed": true, "searched_at": "2026-12-30T06:54:31.857135+00:00", "uid": 74009641}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36550, "name": "Alba Rieti Alto Lazio", "retry_needed": true, "searched_at": "2026-12-30T06:54:31.857135+00:00", "uid": 2000583698}
