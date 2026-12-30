@@ -216,3 +216,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36497, "name": "VV Alem", "retry_needed": true, "searched_at": "2026-12-29T11:22:45.737273+00:00", "uid": 2000045912}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36500, "name": "VV Clinge", "retry_needed": true, "searched_at": "2026-12-29T18:57:20.922155+00:00", "uid": 2000045906}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36501, "name": "VV Daarlerveen", "retry_needed": true, "searched_at": "2026-12-29T18:57:20.922155+00:00", "uid": 2000192201}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36508, "name": "VV Oosterparkers", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 2000004786}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36516, "name": "World Sportservice", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 2000583689}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36524, "name": "Winslow United", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 8601395}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36525, "name": "A.C. Borghetto 1937", "retry_needed": true, "searched_at": "2026-12-30T00:22:28.247040+00:00", "uid": 43386560}
