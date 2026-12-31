@@ -242,3 +242,6 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36593, "name": "Atletico Agropoli", "retry_needed": true, "searched_at": "2026-12-31T16:41:02.697845+00:00", "uid": 2000581620}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36595, "name": "Atletico Capranica", "retry_needed": true, "searched_at": "2026-12-31T16:41:02.697845+00:00", "uid": 43385947}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36596, "name": "Atletico Castelfranci 1983", "retry_needed": true, "searched_at": "2026-12-31T16:41:02.697845+00:00", "uid": 43210800}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36608, "name": "Atletico Roccascalegna", "retry_needed": true, "searched_at": "2026-12-31T22:15:11.539119+00:00", "uid": 43093793}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36610, "name": "Atletico San Lucido", "retry_needed": true, "searched_at": "2026-12-31T22:15:11.539119+00:00", "uid": 43106580}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36614, "name": "Azzurra Gorizia", "retry_needed": true, "searched_at": "2026-12-31T22:15:11.539119+00:00", "uid": 2000117947}
