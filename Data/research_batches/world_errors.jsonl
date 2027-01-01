@@ -245,3 +245,7 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36608, "name": "Atletico Roccascalegna", "retry_needed": true, "searched_at": "2026-12-31T22:15:11.539119+00:00", "uid": 43093793}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36610, "name": "Atletico San Lucido", "retry_needed": true, "searched_at": "2026-12-31T22:15:11.539119+00:00", "uid": 43106580}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36614, "name": "Azzurra Gorizia", "retry_needed": true, "searched_at": "2026-12-31T22:15:11.539119+00:00", "uid": 2000117947}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36621, "name": "Balvano", "retry_needed": true, "searched_at": "2027-01-01T02:46:27.790940+00:00", "uid": 43065102}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36625, "name": "Baringa FC", "retry_needed": true, "searched_at": "2027-01-01T02:46:27.790940+00:00", "uid": 2000307198}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36629, "name": "Beato Bonaventura", "retry_needed": true, "searched_at": "2027-01-01T02:46:27.790940+00:00", "uid": 2000048366}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36630, "name": "Bekasi City Women", "retry_needed": true, "searched_at": "2027-01-01T02:46:27.790940+00:00", "uid": 2000559310}
