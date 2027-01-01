@@ -252,3 +252,5 @@
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36637, "name": "Bisalta Calcio", "retry_needed": true, "searched_at": "2027-01-01T10:18:36.491645+00:00", "uid": 43066563}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36647, "name": "Boldklubben af 1973 Slagelse", "retry_needed": true, "searched_at": "2027-01-01T10:18:36.491645+00:00", "uid": 27134996}
 {"error": "Commons API error: cirrussearch-too-busy-error", "index": 36649, "name": "Bondeno Calcio", "retry_needed": true, "searched_at": "2027-01-01T10:18:36.491645+00:00", "uid": 43106378}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36658, "name": "Borore 1967", "retry_needed": true, "searched_at": "2027-01-01T18:21:14.473356+00:00", "uid": 43106577}
+{"error": "Commons API error: cirrussearch-too-busy-error", "index": 36659, "name": "Borstahusens BK", "retry_needed": true, "searched_at": "2027-01-01T18:21:14.473356+00:00", "uid": 68020044}
